@@ -1,4 +1,9 @@
-# Welcome to the hola-supermercado wiki!
+# Idee
+ATM locator die in een bankapp geïntegreerd kan worden.
 
-## Business idea
-ATM locator which can be integrated in the banking app.
+# Use cases
+* Het lokaliseren van pinautomaten in de buurt.
+* Weergeven van informatie per pinautomaat.
+* Pinnen met je mobiele telefoon.
+
+
